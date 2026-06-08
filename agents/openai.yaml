@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Paper Revision Engine"
+  short_description: "Grounded academic paper revision workflow"
+  default_prompt: "Use $research-paper-revision-engine to audit and revise my LaTeX paper without fabricating data."
